@@ -2,22 +2,27 @@
 
 ## Quick Start
 
+Install requirements from requirements.txt
+
 ```
 from turtlegl import *
 
-window = Window()
-turtle = Turtle(window)
+mywindow = Window() # Window object
+turtle = Turtle(mywindow) # A new Turtle object
 
-@run(window)
-def main():
+@run(mywindow) # Boilerplate wrapper. Supply with a Window object
+def main(): # Put your stuff inside this function
+    # Always put your code inside a wrapped (by the run decorator) function
     turtle.goto((100, -200))
     turtle.goto((200, 200))
-    turtle.sleep(5)
+    turtle.sleep(5) # 5 seconds
     turtle.setColor((0.5,0.0,1.0))
     turtle.goto((-37, -50))
+    # Sorry, no other functions yet.
 
-    start(True)
+start() # Start the program
 ```
+You must always have a `Window` object and a `run` decorator wrapping your code. Put `start()` at the end of every TurtleGL program
 
 ## Available Classes
 ### Window
@@ -56,4 +61,4 @@ turtle.goto((-37, -50))
 - `max_vertices`: `int` - pre-defined buffer size (you cannot have more points in your drawing than this) 
 
 **Methods:**
-TODO
+TODO (meanwhile you can check out the comments inside turtlegl classes' methods.
