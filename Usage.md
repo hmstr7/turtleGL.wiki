@@ -20,4 +20,27 @@ mywindow = Window(title="TurtleGL testing", width=800, height=600)
 - Any other pyglet window params.
 
 ### Turtle 
+A turtle object, usage is similar to the Python's built-in turtle module.
+
+
+```````turtle = Turtle(mywindow)```````
+
+```````[...]```````
+
+```````turtle.goto((100, -200))```````
+
+```````turtle.goto((200, 200))```````
+
+```````turtle.sleep(5)```````
+
+```````turtle.setColor((0.5,0.0,1.0))```````
+
+```````turtle.goto((-37, -50))```````
+
+
+**Parameters:**
+- `window`: `Window` - link the turtle to the previously created `Window` object (needed to get the OpenGL context and window dimensions).
+- `color`: `tuple[float,float,float]` - initial color in the format `(r,g,b)`, each value being between 0.0 and 1.0 (ex. `(0.0,0.0,0.0)` - black; `(1.0,0.0,0.0)` - red etc.).
+- `init_pos`: `tuple[int,int]` - initial position for turtle to spawn in (a tuple in the format `(from -WINDOW_WIDTH/2 to WINDOW_WIDTH/2, from -WINDOW_HEIGHT/2 to WINDOW_HEIGHT/2)`).
+
 TODO
